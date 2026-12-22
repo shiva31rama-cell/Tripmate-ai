@@ -366,3 +366,7 @@ Official routing references:
 ### Browser security headers
 
 The Nginx frontend sends X-Content-Type-Options, X-Frame-Options, Referrer-Policy and a Permissions-Policy limiting geolocation to the app origin and disabling camera/microphone access. The app intentionally asks for browser location only after the traveller initiates Nearby Search. HTTPS/TLS and any HSTS policy must be configured at the production reverse proxy/load balancer that terminates TLS; this development container serves HTTP internally.
+
+## Project and interview walkthrough
+
+For the user journey, service architecture, data-trust rules, technology roles, implementation boundaries and interview questions, see [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
